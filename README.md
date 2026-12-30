@@ -34,9 +34,11 @@ studies using SolidWorks Simulation.
 The preliminary FEA verified a minimum factor of
 safety of 2.10, meeting the required minimum of 2.
 
-<img width="250" height="170" alt="6YDisplacement" src="https://github.com/user-attachments/assets/9776bd99-7e72-44c6-960c-998928925dfc" />
+
 <img width="393" height="302" alt="5PrelimStress" src="https://github.com/user-attachments/assets/dea67798-cc57-40b8-a4b3-ae355e12f888" />
-<img width="461" height="303" alt="4FEAMesh" src="https://github.com/user-attachments/assets/bb91eac7-5ea8-446f-8ab8-0e6d7e888d59" /><img width="571" height="387" alt="7Zdisplacement" src="https://github.com/user-attachments/assets/2d7cf31d-542a-4e18-8fb4-62486ae0f498" />
+<img width="461" height="303" alt="4FEAMesh" src="https://github.com/user-attachments/assets/bb91eac7-5ea8-446f-8ab8-0e6d7e888d59" />
+<img width="250" height="170" alt="6YDisplacement" src="https://github.com/user-attachments/assets/9776bd99-7e72-44c6-960c-998928925dfc" />
+<img width="571" height="387" alt="7Zdisplacement" src="https://github.com/user-attachments/assets/2d7cf31d-542a-4e18-8fb4-62486ae0f498" />
 
 ## 4. Aerodynamic CFD
 Performed CFD simulations at 300 km/h to evaluate
