@@ -25,7 +25,7 @@ by optimizing thickness and introducing a cutout.
 <img width="311" height="392" alt="2Initial Support" src="https://github.com/user-attachments/assets/09b719a5-f045-4f7b-ada5-411000d57e70" />
 
 ### Optimized Design
-<img width="387" height="515" alt="3OptimizedSupport" src="https://github.com/user-attachments/assets/570b2567-2fdf-408b-8fa9-8e0266d1fe87" />
+<img width="311" height="392" alt="3OptimizedSupport" src="https://github.com/user-attachments/assets/570b2567-2fdf-408b-8fa9-8e0266d1fe87" />
 
 ## 3. Structural FEA
 Conducted structural analysis and mesh refinement
