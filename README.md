@@ -14,6 +14,7 @@ The design reduced support weight by 51% while allowing
 wing angles of 10°, 20°, and 30°.
 
 ## 1. Final Design
+<img width="487" height="235" alt="1Final Assembly" src="https://github.com/user-attachments/assets/b86c76b5-c515-4468-9f31-c0e6eb3b36f7" />
 
 
 ## 2. Design Optimization
@@ -21,7 +22,8 @@ Reduced the support mass from 850.49 g to 419.37 g
 by optimizing thickness and introducing a cutout.
 
 ### Initial Design
-[Insert initial support image here]
+<img width="311" height="392" alt="2Initial Support" src="https://github.com/user-attachments/assets/09b719a5-f045-4f7b-ada5-411000d57e70" />
+
 
 ### Optimized Design
 [Insert optimized support image here]
