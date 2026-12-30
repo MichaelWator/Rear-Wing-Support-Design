@@ -55,6 +55,6 @@ The integrated 30° analysis produced a factor
 of safety of 3.68.
 
 <img width="373" height="315" alt="13IntegratedDisplacement" src="https://github.com/user-attachments/assets/1edf2524-cf87-4730-93cf-3f9b3707ffb8" />
-<img width="545" height="309" alt="12IntegratedFEAstress" src="https://github.com/user-attachments/assets/f86d8adc-5eab-458e-9beb-d6de227fa2b0" />
-<img width="520" height="294" alt="11CFDtoFEApressure" src="https://github.com/user-attachments/assets/bcd74e5a-2101-4cf6-a050-f35f651388c1" />
+<img width="545" height="315" alt="12IntegratedFEAstress" src="https://github.com/user-attachments/assets/f86d8adc-5eab-458e-9beb-d6de227fa2b0" />
+<img width="520" height="315" alt="11CFDtoFEApressure" src="https://github.com/user-attachments/assets/bcd74e5a-2101-4cf6-a050-f35f651388c1" />
 
