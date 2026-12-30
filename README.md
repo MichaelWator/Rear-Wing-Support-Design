@@ -43,8 +43,11 @@ safety of 2.10, meeting the required minimum of 2.
 ## 4. Aerodynamic CFD
 Performed CFD simulations at 300 km/h to evaluate
 aerodynamic performance at different wing angles.
+10°
 <img width="427" height="237" alt="10-10degCFDpressureview" src="https://github.com/user-attachments/assets/25d66fa1-0f27-4d50-af75-ef243e7ff9c8" />
+20°
 <img width="427" height="237" alt="9-20degCFDpressureview" src="https://github.com/user-attachments/assets/6e9b727d-c1cf-4bd5-a681-2884dd356324" />
+30°
 <img width="427" height="237" alt="8-30degCFDPressureview" src="https://github.com/user-attachments/assets/6431a4d8-5fbd-41e6-80f4-8958474bdcd2" />
 
 ## 5. Integrated CFD and FEA
